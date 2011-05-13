@@ -46,6 +46,6 @@ off your computer.
 <b>restore mode</b> will restore the configuration
 
 <b>scripting mode</b> this mode will do exactly the same as backup mode but
-also will turn on the RHEV Windows Service after the backup.
+also will turn on the RHEV Windows Service after the backup.<br>
 To schedule a task on Windows, please verify:
 http://msdn.microsoft.com/en-us/library/bb756979.aspx
