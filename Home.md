@@ -52,10 +52,31 @@ off your computer.
 <b>scripting mode</b> this mode will do exactly the same as backup mode but
 also will turn on the RHEV Windows Service after the backup.<br>
 To schedule a task on Windows, please verify:
-http://msdn.microsoft.com/en-us/library/bb756979.aspx
+[[http://msdn.microsoft.com/en-us/library/bb756979.aspx]]
 
 # Source code
 [[https://github.com/dougsland/rhevUP]]
+
+# Developers
+If you would like to help the project, below some tips:
+
+* Install Visual Studio 2008
+* Download ILMerge.exe  (to merge rhevUP with GNU GetOpt library)<br>
+[[http://www.microsoft.com/downloads/en/details.aspx?FamilyID=22914587-b4ad-4eae-87cf-b14ae6a939b0]]
+
+Example:<br>
+```ILMerge.exe /t:exe /out:merged-rhevUP.exe rhevUP.exe Gnu.Getopt.dll```
+
+References required to build the project:<br>
+```System.ServiceProcess```<br>
+```Gnu.Getopt```<br>
+```System```<br>
+```System.Core```<br>
+```System.Data```<br>
+```System.Data.DataSetExtensions```<br>
+```System.Management```<br>
+```System.XML```<br>
+```System.XML.Linq```<br>
 
 # Contact
 dougsland at redhat dot com
