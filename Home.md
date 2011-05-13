@@ -133,7 +133,7 @@ rhevm_history (in case exists)
 # Reports
 ## User is not authorized to perform this action (Local Computer Account)
 
-This issue happens because when you use Local Computer accounts, their id objects are uniques for that machine and moving these users to a new machine they will adquire new id object (this is not true when use Active Directory). 
+This issue happens because when you use Local Computer accounts, their id objects are uniques for that machine (Windows2003 or Windows2008) and moving these users to a new machine they will adquire new id object (this is not true when use Active Directory). 
 
 To fix:
 
@@ -164,7 +164,7 @@ id	role_id	is_readonly	ad_element_id<br>
 <b>00000000-0000-0000-0000-000000000001</b>  = Able to login<br>
 <b>00000000-0000-0000-0001-000000000003</b>  = Not able to login<br>
  
-If you would like to see more details about roles, check below:
+If you would like to see more details about roles, check below:<br>
 ```use rhevm;```<br>
 ```select * from dbo.roles;```
  
