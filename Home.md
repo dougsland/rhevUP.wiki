@@ -141,13 +141,12 @@ To fix:
 ```use rhevm;```<br>
 ```select * from dbo.users;```
  
-<b>Example</b>:
+<b><u>Example</u></b>:
  
 userid	                                name	           surname	domain<br>
 ```D0ECDCE4-431A-4E5C-8888-51D373F520B4	Douglas	           Landgraf	mydomain```<br>
 ```38EABAB1-80CA-53A0-CBE5-5C75ED030000	Doug	           NULL	        mydomain```<br>
 ```4D0F173A-92EB-A925-43FF-AC8BF4030000	rhevadmin	   NULL	        mydomain```<br>
- 
  
 2 - Now we need to check which permissions which user has. Please check the field <b>ad_element_id</b> against userid and check the role_id field.<br>
 ```use rhevm;```<br>
@@ -161,7 +160,7 @@ id	role_id	is_readonly	ad_element_id<br>
 ```20525e30-3ecc-4320-af8f-c3abedf4ad1a	00000000-0000-0000-0001-000000000001	False	38eabab1-80ca-53a0-cbe5-5c75ed030000```<br>
 ```4089d3c5-d5f5-4abc-92a5-d13e49a8b4e3	00000000-0000-0000-0001-000000000003	False	d0ecdce4-431a-4e5c-8888-51d373f520b4```<br>
  
-<b>Where</b>:<br>
+<b><u>Where</u></b>:<br>
 <b>00000000-0000-0000-0000-000000000001</b>  = Able to login<br>
 <b>00000000-0000-0000-0001-000000000003</b>  = Not able to login<br>
  
@@ -169,7 +168,7 @@ If you would like to see more details about roles, check below:
 ```use rhevm;```<br>
 ```select * from dbo.roles;```
  
-id	name	description	is_readonly
+id	name	description	is_readonly<br>
 ```00000000-0000-0000-0000-000000000001	SuperUser	Roles management administrator	True```<br>
 ```00000000-0000-0000-0001-000000000001	RHEVMUser	RHEVM user	True```<br>
 ```00000000-0000-0000-0001-000000000002	RHEVMPowerUser	RHEVM power user	True```<br>
