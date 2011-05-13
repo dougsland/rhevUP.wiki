@@ -78,13 +78,13 @@ If you would like to help the project, below some tips:
 ```System.XML```<br>
 ```System.XML.Linq```<br>
 
-# How the migration works?
+# Can I do manually the work? 
 
 <u>on <b>Windows 2003</b> (backup data)</u><br>
 1) Stop all RHEVM Service<br>
 2) Backup databases<br>
-*  rhevm<br>
-*  rhevm_history (in case exists)
+rhevm<br>
+rhevm_history (in case exists)
 
 3) Backup Service CA directory<br>
 ```C:\Program Files\RedHat\RHEVManager\Service\ca```
@@ -115,10 +115,10 @@ If you would like to help the project, below some tips:
 ```C:\Inetpub\wwwroot\ca.crt```<br>
 ```C:\Inetpub\wwwroot\rhevm.ssh.key.txt```<br>
 ```C:\Program Files\RedHat\RHEVManager\Service\rhevm.pfx```<br>
-To rhevm.pfx file, add FULL Control permission to Network Service user.
 
-5) Restore your certificates on Local Computer account (using mmc)
+5)To rhevm.pfx file, add FULL Control permission to Network Service user.
+6) Restore your certificates on Local Computer account (using mmc)
+7) Start all RHEVM Windows Services
 
-6) Start all RHEVM Windows Services
 # Contact
 dougsland at redhat dot com
