@@ -1,5 +1,5 @@
 Welcome to the rhevUP wiki!<br>
-An Open Source Disaster Recovery and Migration tool for RHEV 2.x series
+An Open Source Disaster Recovery and Migration tool for Red Hat Enterprise Virtualization (RHEV) 2.x series
 
 # About 
 rhevUP is a console tool written in C# for Microsoft Windows 2003/2008 which contain the following goals:<br>
