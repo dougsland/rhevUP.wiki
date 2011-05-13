@@ -2,7 +2,7 @@ Welcome to the rhevUP wiki!<br>
 An Open Source Disaster Recovery and Migration tool for RHEV 2.x series
 
 # About 
-rhevUP is a console tool for Microsoft Windows 2003/2008 which contain the following goals:<br>
+rhevUP is a console tool written in C# for Microsoft Windows 2003/2008 which contain the following goals:<br>
 
 * Backup current RHEV environment on Windows<br>
 * Restore RHEV environment on Windows<br>
@@ -53,3 +53,9 @@ off your computer.
 also will turn on the RHEV Windows Service after the backup.<br>
 To schedule a task on Windows, please verify:
 http://msdn.microsoft.com/en-us/library/bb756979.aspx
+
+# Source code
+[[https://github.com/dougsland/rhevUP]]
+
+# Contact
+dougsland at redhat dot com
