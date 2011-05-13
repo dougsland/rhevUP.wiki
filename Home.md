@@ -11,7 +11,7 @@ rhevUP is a console tool written in C# for Microsoft Windows 2003/2008 which con
 License: GPLv2<br>
 Libraries: rhevUP uses the GNU Getopt library (LGPL) for .NET
 
-Supported Environment<br>:
+Supported Environment:<br>
 
 * Microsoft Windows 2003
 * Microsoft Windows 2008
@@ -126,7 +126,61 @@ rhevm_history (in case exists)
 
 5)To rhevm.pfx file, add FULL Control permission to Network Service user.<br>
 6) Restore your certificates on Local Computer account (using mmc)<br>
+
 7) Start all RHEVM Windows Services<br>
+
+
+# Reports
+## User is not authorized to perform this action (Local Computer Account)
+
+This issue happens because when you use Local Computer accounts, their id objects are uniques for that machine and moving these users to a new machine they will adquire new id object (this is not true when use Active Directory). 
+
+To fix:
+
+1 - We need to identify userid from each RHEV user.<br>
+```use rhevm;```<br>
+```select * from dbo.users;```
+ 
+Example:
+ 
+<b>userid	                                name	           surname	domain</b><br>
+```D0ECDCE4-431A-4E5C-8888-51D373F520B4	Douglas	           Landgraf	mydomain```<br>
+```38EABAB1-80CA-53A0-CBE5-5C75ED030000	Doug	           NULL	        mydomain```<br>
+```4D0F173A-92EB-A925-43FF-AC8BF4030000	rhevadmin	   NULL	        mydomain```<br>
+ 
+ 
+2 - Now we need to check which permissions which user has. Please check the field ad_element_id against userid and check the role_id field.
+use rhevm;
+select * from dbo.permissions;
+ 
+id	role_id	is_readonly	ad_element_id
+18133e7e-45f0-4dd7-bd56-051374a71d0a	00000000-0000-0000-0000-000000000001	False	22567dd9-97b7-4957-9734-81b4decd2990
+822edce8-eec2-451f-aead-4d559b6268b4	00000000-0000-0000-0000-000000000001	False	4d0f173a-92eb-a925-43ff-ac8bf4030000
+4fc16cf4-645b-4b53-b22a-83fee7377c4f	00000000-0000-0000-0001-000000000003	False	38eabab1-80ca-53a0-cbe5-5c75ed030000
+6ea9a353-37a1-4fce-8b2a-ad83275bad26	00000000-0000-0000-0001-000000000001	False	d0ecdce4-431a-4e5c-8888-51d373f520b4
+20525e30-3ecc-4320-af8f-c3abedf4ad1a	00000000-0000-0000-0001-000000000001	False	38eabab1-80ca-53a0-cbe5-5c75ed030000
+4089d3c5-d5f5-4abc-92a5-d13e49a8b4e3	00000000-0000-0000-0001-000000000003	False	d0ecdce4-431a-4e5c-8888-51d373f520b4
+ 
+ 
+Where:
+00000000-0000-0000-0000-000000000001  = Able to login
+00000000-0000-0000-0001-000000000003  = Not able to login
+ 
+If you would like to see more details about roles, check below:
+use rhevm;
+select * from dbo.roles;
+ 
+id	name	description	is_readonly
+00000000-0000-0000-0000-000000000001	SuperUser	Roles management administrator	True
+00000000-0000-0000-0001-000000000001	RHEVMUser	RHEVM user	True
+00000000-0000-0000-0001-000000000002	RHEVMPowerUser	RHEVM power user	True
+00000000-0000-0000-0001-000000000003	RHEVMVDIUser	RHEVM VDI user	True
+ 
+ 
+So, How to fix the issue?
+ 
+use rhevm;
+update dbo.permissions set role_id='00000000-0000-0000-0000-000000000001' where ad_element_id='user_id entry from users table';
 
 # Contact
 Please share your experience: dougsland at redhat dot com
