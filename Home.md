@@ -116,9 +116,9 @@ rhevm_history (in case exists)
 ```C:\Inetpub\wwwroot\rhevm.ssh.key.txt```<br>
 ```C:\Program Files\RedHat\RHEVManager\Service\rhevm.pfx```<br>
 
-5)To rhevm.pfx file, add FULL Control permission to Network Service user.
-6) Restore your certificates on Local Computer account (using mmc)
-7) Start all RHEVM Windows Services
+5)To rhevm.pfx file, add FULL Control permission to Network Service user.<br>
+6) Restore your certificates on Local Computer account (using mmc)<br>
+7) Start all RHEVM Windows Services<br>
 
 # Contact
-dougsland at redhat dot com
+Please share your experience: dougsland at redhat dot com
