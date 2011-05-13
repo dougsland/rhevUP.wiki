@@ -109,6 +109,7 @@ rhevm_history (in case exists)
 1) Install a clean RHEV-M software<br>
 2) Stop all RHEV-M services<br>
 3) Restore the databases<br>
+
 4) Replace (do a backup first of your current files) the following files from your backup:<br>
 ```C:\Program Files\RedHat\RHEVManager\Service\ca\ca.pem```<br>
 ```C:\Program Files\RedHat\RHEVManager\Service\ca\private\ca.pem```<br>
