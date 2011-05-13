@@ -154,32 +154,31 @@ userid	                                name	           surname	domain<br>
 ```select * from dbo.permissions;```
  
 id	role_id	is_readonly	ad_element_id<br>
-```18133e7e-45f0-4dd7-bd56-051374a71d0a	00000000-0000-0000-0000-000000000001	False	22567dd9-97b7-4957-9734-81b4decd2990```
-```822edce8-eec2-451f-aead-4d559b6268b4	00000000-0000-0000-0000-000000000001	False	4d0f173a-92eb-a925-43ff-ac8bf4030000```
-```4fc16cf4-645b-4b53-b22a-83fee7377c4f	00000000-0000-0000-0001-000000000003	False	38eabab1-80ca-53a0-cbe5-5c75ed030000```
-```6ea9a353-37a1-4fce-8b2a-ad83275bad26	00000000-0000-0000-0001-000000000001	False	d0ecdce4-431a-4e5c-8888-51d373f520b4```
-```20525e30-3ecc-4320-af8f-c3abedf4ad1a	00000000-0000-0000-0001-000000000001	False	38eabab1-80ca-53a0-cbe5-5c75ed030000```
-```4089d3c5-d5f5-4abc-92a5-d13e49a8b4e3	00000000-0000-0000-0001-000000000003	False	d0ecdce4-431a-4e5c-8888-51d373f520b4```
+```18133e7e-45f0-4dd7-bd56-051374a71d0a	00000000-0000-0000-0000-000000000001	False	22567dd9-97b7-4957-9734-81b4decd2990```<br>
+```822edce8-eec2-451f-aead-4d559b6268b4	00000000-0000-0000-0000-000000000001	False	4d0f173a-92eb-a925-43ff-ac8bf4030000```<br>
+```4fc16cf4-645b-4b53-b22a-83fee7377c4f	00000000-0000-0000-0001-000000000003	False	38eabab1-80ca-53a0-cbe5-5c75ed030000```<br>
+```6ea9a353-37a1-4fce-8b2a-ad83275bad26	00000000-0000-0000-0001-000000000001	False	d0ecdce4-431a-4e5c-8888-51d373f520b4```<br>
+```20525e30-3ecc-4320-af8f-c3abedf4ad1a	00000000-0000-0000-0001-000000000001	False	38eabab1-80ca-53a0-cbe5-5c75ed030000```<br>
+```4089d3c5-d5f5-4abc-92a5-d13e49a8b4e3	00000000-0000-0000-0001-000000000003	False	d0ecdce4-431a-4e5c-8888-51d373f520b4```<br>
  
-<b>Where</b>:
-<b>00000000-0000-0000-0000-000000000001</b>  = Able to login
-<b>00000000-0000-0000-0001-000000000003</b>  = Not able to login
+<b>Where</b>:<br>
+<b>00000000-0000-0000-0000-000000000001</b>  = Able to login<br>
+<b>00000000-0000-0000-0001-000000000003</b>  = Not able to login<br>
  
 If you would like to see more details about roles, check below:
-use rhevm;
-select * from dbo.roles;
+```use rhevm;```<br>
+```select * from dbo.roles;```
  
 id	name	description	is_readonly
-00000000-0000-0000-0000-000000000001	SuperUser	Roles management administrator	True
-00000000-0000-0000-0001-000000000001	RHEVMUser	RHEVM user	True
-00000000-0000-0000-0001-000000000002	RHEVMPowerUser	RHEVM power user	True
-00000000-0000-0000-0001-000000000003	RHEVMVDIUser	RHEVM VDI user	True
+```00000000-0000-0000-0000-000000000001	SuperUser	Roles management administrator	True```<br>
+```00000000-0000-0000-0001-000000000001	RHEVMUser	RHEVM user	True```<br>
+```00000000-0000-0000-0001-000000000002	RHEVMPowerUser	RHEVM power user	True```<br>
+```00000000-0000-0000-0001-000000000003	RHEVMVDIUser	RHEVM VDI user	True```<br>
  
+<b><u>So, How to fix the issue?</u></b>
  
-So, How to fix the issue?
- 
-use rhevm;
-update dbo.permissions set role_id='00000000-0000-0000-0000-000000000001' where ad_element_id='user_id entry from users table';
+```use rhevm;```<br>
+```update dbo.permissions set role_id='00000000-0000-0000-0000-000000000001' where ad_element_id='user_id entry from users table';```
 
 # Contact
 Please share your experience: dougsland at redhat dot com
