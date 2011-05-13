@@ -133,7 +133,7 @@ rhevm_history (in case exists)
 # Reports
 ## User is not authorized to perform this action (Local Computer Account)
 
-This issue happens because when you use Local Computer accounts, their id objects are uniques for that machine (Windows2003 or Windows2008) and moving these users to a new machine they will adquire new id object (this is not true when use Active Directory). 
+This issue happens because when you use Local Computer accounts, their id objects are uniques for that machine (Windows2003 or Windows2008) and moving these users to a new machine they will adquire a new id object (this is not true/needed when use Active Directory). 
 
 To fix:
 
