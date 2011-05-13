@@ -1,7 +1,7 @@
 Welcome to the rhevUP wiki!
 
 # About 
-rhevUP is a console tool for Microsoft Windows 2003/2008 which contain the following goals:
+rhevUP is a console tool for Microsoft Windows 2003/2008 which contain the following goals:<br>
   * Migrate RHEV environment from Windows 2003 to Windows 2008
   * Backup current RHEV environment on Windows
   * Restore RHEV environment on Windows
