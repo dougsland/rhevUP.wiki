@@ -11,6 +11,12 @@ rhevUP is a console tool written in C# for Microsoft Windows 2003/2008 which con
 License: GPLv2<br>
 Libraries: rhevUP uses the GNU Getopt library (LGPL) for .NET
 
+Supported Environment<br>
+* Microsoft Windows 2003
+* Microsoft Windows 2008
+* Active Directory 
+* Local Computer Account
+
 # Download
 [[https://github.com/dougsland/rhevUP/downloads]]
 
