@@ -27,10 +27,10 @@ Ex.: (<b>backup)</b>:<br>
     -p c:\Program Files\RedHat\RHEVManager```
 
 Ex.: (<b>scripting (backup mode)</b>):<br>
-    C:\>rhevUP -q -b -n "(local)\sqlexpress" -d C:\myBackupDir -i C:\inetpub\wwwroot -p c:\Program Files\RedHat\RHEVManager"
+```C:\>rhevUP -q -b -n "(local)\sqlexpress" -d C:\myBackupDir -i C:\inetpub\wwwroot -p c:\Program Files\RedHat\RHEVManager```
 
 Ex.: (<b>restore</b>):<br>
-    C:\>rhevUP -r -n "(local)\sqlexpress" -s C:\myBackupDir -i C:\inetpub\wwwroot -p c:\Program Files (x86)\RedHat\RHEVManager
+```C:\>rhevUP -r -n "(local)\sqlexpress" -s C:\myBackupDir -i C:\inetpub\wwwroot -p c:\Program Files (x86)\RedHat\RHEVManager```
 
 <b>backup mode</b> will backup the following files:
 
