@@ -135,6 +135,8 @@ rhevm_history (in case exists)
 # Reports
 ## User is not authorized to perform this action (Local Computer Account)
 
+After the migration from Windows 2003 to Windows 2008, I cannot login anymore to Admin Portal and I received the message "User is not authorized to perform this action". What happened? 
+
 This issue happens because when you use Local Computer accounts, their id objects are uniques for that machine (Windows2003 or Windows2008) and moving these users to a new machine they will adquire a new id object (this is not true/needed when use Active Directory). 
 
 To fix:
