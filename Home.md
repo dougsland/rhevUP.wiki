@@ -11,6 +11,9 @@ rhevUP is a console tool for Microsoft Windows 2003/2008 which contain the follo
 License: GPLv2<br>
 Libraries: rhevUP uses the GNU Getopt library (LGPL) for .NET
 
+# Download
+[[https://github.com/dougsland/rhevUP/downloads]]
+
 # How can I use it?
 ```
 rhevUP offers the following options:
