@@ -64,10 +64,10 @@ If you would like to help the project, below some tips:
 * Download ILMerge.exe  (to merge rhevUP with GNU GetOpt library)<br>
 [[http://www.microsoft.com/downloads/en/details.aspx?FamilyID=22914587-b4ad-4eae-87cf-b14ae6a939b0]]
 
-Example:<br>
+<u>Example</u>:<br>
 ```ILMerge.exe /t:exe /out:merged-rhevUP.exe rhevUP.exe Gnu.Getopt.dll```
 
-References required to build the project:<br>
+<u>References required to build the project</u>:<br>
 ```System.ServiceProcess```<br>
 ```Gnu.Getopt```<br>
 ```System```<br>
@@ -78,5 +78,48 @@ References required to build the project:<br>
 ```System.XML```<br>
 ```System.XML.Linq```<br>
 
+# How the migration works?
+
+<u>on <b>Windows 2003</b> (backup data)</u><br>
+1) Stop all RHEVM Service<br>
+2) Backup databases<br>
+*  rhevm<br>
+*  rhevm_history (in case exists)
+
+3) Backup Service CA directory<br>
+```C:\Program Files\RedHat\RHEVManager\Service\ca```
+
+4) Backup private key, CA Certs, .config Files and XML<br>
+```C:\Program Files\RedHat\RHEVManager\Service\rhevm.pfx```<br>
+```C:\Program Files\RedHat\RHEVManager\Service\rhevm.ssh.key```<br>
+```C:\Program Files\RedHat\RHEVManager\Service\RHEVManager.exe.config```<br>
+```C:\Program Files\RedHat\RHEVManager\Service\RHEVMHistoryService.exe.config```<br>
+```C:\Program Files\RedHat\RHEVManager\Service\RHEVMNotificationService.exe.config```<br>
+```C:\Program Files\RedHat\RHEVManager\Service\FieldsInVDCConfig.xml```<br>
+```C:\Inetpub\wwwroot\ca.crt```<br>
+```C:\Inetpub\wwwroot\rhevm.ssh.key.txt```<br>
+
+5) Backup the current certificates installed (using mmc) from Local Computer Account on:
+ - Trusted Root Certificate Authorities with subject RHEVM CA<br>
+ - Trusted Publishers with Subject Red Hat<br>
+ - Personal certs with Subject your RHEV-M host<br>
+
+<u><b>Restoring</b> the data on Windows 2008</u>
+
+0) Make sure you have configured the same DNS entry from the previous machine<br>
+1) Install a clean RHEV-M software<br>
+2) Stop all RHEV-M services<br>
+3) Restore the databases<br>
+4) Replace (do a backup first of your current files) the following files from your backup:<br>
+``` - C:\Program Files\RedHat\RHEVManager\Service\ca\ca.pem```<br>
+``` - C:\Program Files\RedHat\RHEVManager\Service\ca\private\ca.pem```<br>
+``` - C:\Inetpub\wwwroot\ca.crt```<br>
+``` - C:\Inetpub\wwwroot\rhevm.ssh.key.txt```<br>
+``` - C:\Program Files\RedHat\RHEVManager\Service\rhevm.pfx```<br>
+To rhevm.pfx file, add FULL Control permission to Network Service user.
+
+5) Restore your certificates on Local Computer account (using mmc)
+
+6) Start all RHEVM Windows Services
 # Contact
 dougsland at redhat dot com
