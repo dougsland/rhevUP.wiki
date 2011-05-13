@@ -110,11 +110,11 @@ If you would like to help the project, below some tips:
 2) Stop all RHEV-M services<br>
 3) Restore the databases<br>
 4) Replace (do a backup first of your current files) the following files from your backup:<br>
-``` - C:\Program Files\RedHat\RHEVManager\Service\ca\ca.pem```<br>
-``` - C:\Program Files\RedHat\RHEVManager\Service\ca\private\ca.pem```<br>
-``` - C:\Inetpub\wwwroot\ca.crt```<br>
-``` - C:\Inetpub\wwwroot\rhevm.ssh.key.txt```<br>
-``` - C:\Program Files\RedHat\RHEVManager\Service\rhevm.pfx```<br>
+```C:\Program Files\RedHat\RHEVManager\Service\ca\ca.pem```<br>
+```C:\Program Files\RedHat\RHEVManager\Service\ca\private\ca.pem```<br>
+```C:\Inetpub\wwwroot\ca.crt```<br>
+```C:\Inetpub\wwwroot\rhevm.ssh.key.txt```<br>
+```C:\Program Files\RedHat\RHEVManager\Service\rhevm.pfx```<br>
 To rhevm.pfx file, add FULL Control permission to Network Service user.
 
 5) Restore your certificates on Local Computer account (using mmc)
