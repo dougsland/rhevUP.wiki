@@ -141,9 +141,9 @@ To fix:
 ```use rhevm;```<br>
 ```select * from dbo.users;```
  
-Example:
+<b>Example</b>:
  
-<b>userid	                                name	           surname	domain</b><br>
+userid	                                name	           surname	domain<br>
 ```D0ECDCE4-431A-4E5C-8888-51D373F520B4	Douglas	           Landgraf	mydomain```<br>
 ```38EABAB1-80CA-53A0-CBE5-5C75ED030000	Doug	           NULL	        mydomain```<br>
 ```4D0F173A-92EB-A925-43FF-AC8BF4030000	rhevadmin	   NULL	        mydomain```<br>
