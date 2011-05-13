@@ -1,4 +1,5 @@
 Welcome to the rhevUP wiki!
+An Open Source Disaster Recovery and Migration tool for RHEV 2.x series
 
 # About 
 rhevUP is a console tool for Microsoft Windows 2003/2008 which contain the following goals:<br>
