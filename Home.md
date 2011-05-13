@@ -99,10 +99,10 @@ If you would like to help the project, below some tips:
 ```C:\Inetpub\wwwroot\ca.crt```<br>
 ```C:\Inetpub\wwwroot\rhevm.ssh.key.txt```<br>
 
-5) Backup the current certificates installed (using mmc) from Local Computer Account on:
- - Trusted Root Certificate Authorities with subject RHEVM CA<br>
- - Trusted Publishers with Subject Red Hat<br>
- - Personal certs with Subject your RHEV-M host<br>
+5) Backup the current certificates installed (using mmc) from Local Computer Account on:<br>
+- Trusted Root Certificate Authorities with subject RHEVM CA<br>
+- Trusted Publishers with Subject Red Hat<br>
+- Personal certs with Subject your RHEV-M host<br>
 
 <u><b>Restoring</b> the data on Windows 2008</u>
 0) Make sure you have configured the same DNS entry from the previous machine<br>
