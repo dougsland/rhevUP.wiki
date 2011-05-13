@@ -105,7 +105,6 @@ If you would like to help the project, below some tips:
  - Personal certs with Subject your RHEV-M host<br>
 
 <u><b>Restoring</b> the data on Windows 2008</u>
-
 0) Make sure you have configured the same DNS entry from the previous machine<br>
 1) Install a clean RHEV-M software<br>
 2) Stop all RHEV-M services<br>
