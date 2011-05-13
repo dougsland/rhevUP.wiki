@@ -137,7 +137,10 @@ This issue happens because when you use Local Computer accounts, their id object
 
 To fix:
 
-1 - We need to identify userid from each RHEV user.<br>
+0 - Download Microsoft SQL Server Management Studio Express and use it to execute below steps
+[[http://www.microsoft.com/downloads/en/details.aspx?FamilyID=c243a5ae-4bd1-4e3d-94b8-5a0f62bf7796]]
+
+1 - To proceed, we need to identify userid from each RHEV user.<br>
 ```use rhevm;```<br>
 ```select * from dbo.users;```
  
