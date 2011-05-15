@@ -111,7 +111,7 @@ rhevm_history (in case exists)
 - Trusted Publishers with Subject Red Hat<br>
 - Personal certs with Subject your RHEV-M host<br>
 
-<u><b>Restoring</b> the data on Windows 2008</u>
+<u><b>Restoring</b> the data on Windows 2008</u><br>
 0) Make sure you have configured the same DNS entry from the previous machine<br>
 1) Install a clean RHEV-M software<br>
 2) Stop all RHEV-M services<br>
