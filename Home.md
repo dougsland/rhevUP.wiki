@@ -192,6 +192,7 @@ __Help menu__<br>
 
 __Backup mode__<br>
 ![Backup mode - screenshot 1](http://cloud.github.com/downloads/dougsland/rhevUP/backup1.png)
+![Backup mode - screenshot 2](http://cloud.github.com/downloads/dougsland/rhevUP/backup2.png)
 
 # Contact
 Please share your experience: dougsland at redhat dot com
