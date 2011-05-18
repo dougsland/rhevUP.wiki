@@ -187,17 +187,17 @@ id	name	description	is_readonly<br>
 ```update dbo.permissions set role_id='00000000-0000-0000-0000-000000000001' where ad_element_id='user_id entry from users table';```
 
 # Screenshots
-__Help menu__<br>
+<b><u>Help menu</b></u><br>
 ![help menu](http://cloud.github.com/downloads/dougsland/rhevUP/help.png)
 
-__Backup mode<br>
+<b><u>Backup mode</b></u><br>
 ![Backup mode - screenshot 1](http://cloud.github.com/downloads/dougsland/rhevUP/backup1.png)<br>
 ![Backup mode - screenshot 2](http://cloud.github.com/downloads/dougsland/rhevUP/backup2.png)<br>
 
-__Restore mode__<br>
+<b><u>Restore mode</b></u><br>
 ![Restore mode - screenshot](http://cloud.github.com/downloads/dougsland/rhevUP/restore.png)
 
-<u>Schedule Backup</u><br>
+<u><b>Schedule Backup</b></u><br>
 ![Schedule Backup](http://cloud.github.com/downloads/dougsland/rhevUP/schedule-job.png)
 
 # Contact
