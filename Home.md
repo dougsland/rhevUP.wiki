@@ -197,8 +197,8 @@ __Backup mode<br>
 __Restore mode__<br>
 ![Restore mode - screenshot](http://cloud.github.com/downloads/dougsland/rhevUP/restore.png)
 
-__Schedule Backup<br>
-[http://cloud.github.com/downloads/dougsland/rhevUP/schedule-job.png](Schedule Backup)
+<u>Schedule Backup</u><br>
+![Schedule Backup](http://cloud.github.com/downloads/dougsland/rhevUP/schedule-job.png)
 
 # Contact
 Please share your experience: dougsland at redhat dot com
