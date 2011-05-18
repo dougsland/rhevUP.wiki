@@ -190,12 +190,15 @@ id	name	description	is_readonly<br>
 __Help menu__<br>
 ![help menu](http://cloud.github.com/downloads/dougsland/rhevUP/help.png)
 
-__Backup mode__<br>
+__Backup mode<br>
 ![Backup mode - screenshot 1](http://cloud.github.com/downloads/dougsland/rhevUP/backup1.png)<br>
 ![Backup mode - screenshot 2](http://cloud.github.com/downloads/dougsland/rhevUP/backup2.png)<br>
 
 __Restore mode__<br>
 ![Restore mode - screenshot](http://cloud.github.com/downloads/dougsland/rhevUP/restore.png)
+
+__Schedule Backup<br>
+[http://cloud.github.com/downloads/dougsland/rhevUP/schedule-job.png](Schedule Backup)
 
 # Contact
 Please share your experience: dougsland at redhat dot com
