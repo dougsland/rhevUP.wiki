@@ -200,5 +200,8 @@ id	name	description	is_readonly<br>
 <u><b>Schedule Backup</b></u><br>
 ![Schedule Backup](http://cloud.github.com/downloads/dougsland/rhevUP/schedule-job.png)
 
+<u><b>RHEV Environment</b></u><br>
+![RHEV environment](http://cloud.github.com/downloads/dougsland/rhevUP/rhev.png)
+
 # Contact
 Please share your experience: dougsland at redhat dot com
