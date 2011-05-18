@@ -186,5 +186,8 @@ id	name	description	is_readonly<br>
 ```use rhevm;```<br>
 ```update dbo.permissions set role_id='00000000-0000-0000-0000-000000000001' where ad_element_id='user_id entry from users table';```
 
+# Screenshots
+![help menu](http://cloud.github.com/downloads/dougsland/rhevUP/help.png)
+
 # Contact
 Please share your experience: dougsland at redhat dot com
