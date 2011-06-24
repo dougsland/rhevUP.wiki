@@ -137,6 +137,7 @@ rhevm_history (in case exists)
 
 Usually it's your machine name\sqlexpress but you can see it opening the SQL Server Management Studio Express and check the Server Name.
 
+![SQL ServerName](http://cloud.github.com/downloads/dougsland/rhevUP/rhevup-servername.png)
 ## User is not authorized to perform this action (Local Computer Account)
 
 The migration from Windows 2003 to Windows 2008 worked just fine but I cannot login anymore to RHEV Admin Portal, received the message "User is not authorized to perform this action". What happened? 
