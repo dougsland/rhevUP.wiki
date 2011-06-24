@@ -26,7 +26,7 @@ Supported Environment:<br>
 # How can I use it?
 ```
 rhevUP offers the following options:
--n SQL serverName
+-n SQL serverName (Ex.: [Machine Name]\sqlexpress)
 -s Source directory which contains the backup for restore
 -r  Restore RHEV Environment
 -b Backup RHEV Environment
@@ -36,14 +36,14 @@ rhevUP offers the following options:
 ```
 
 Ex.: (<b>backup)</b>:<br>
-``` C:\>rhevUP -b -n "(local)\sqlexpress" -d C:\myBackupDir -i C:\inetpub\wwwroot 
+``` C:\>rhevUP -b -n "[Machine Name]\sqlexpress" -d C:\myBackupDir -i C:\inetpub\wwwroot 
     -p c:\Program Files\RedHat\RHEVManager```
 
 Ex.: (<b>scripting (backup mode)</b>):<br>
-```C:\>rhevUP -q -b -n "(local)\sqlexpress" -d C:\myBackupDir -i C:\inetpub\wwwroot -p c:\Program Files\RedHat\RHEVManager```
+```C:\>rhevUP -q -b -n "[Machine Name]\sqlexpress" -d C:\myBackupDir -i C:\inetpub\wwwroot -p c:\Program Files\RedHat\RHEVManager```
 
 Ex.: (<b>restore</b>):<br>
-```C:\>rhevUP -r -n "(local)\sqlexpress" -s C:\myBackupDir -i C:\inetpub\wwwroot -p c:\Program Files (x86)\RedHat\RHEVManager```
+```C:\>rhevUP -r -n "[Machine Name]\sqlexpress" -s C:\myBackupDir -i C:\inetpub\wwwroot -p c:\Program Files (x86)\RedHat\RHEVManager```
 
 <b>backup mode</b> will backup the following files:
 
