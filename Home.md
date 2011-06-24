@@ -135,7 +135,7 @@ rhevm_history (in case exists)
 # Reports
 ## How can I get the SQL Server Name?
 
-Usually it's your machine name\sqlexpress but you can check it opening the SQL Management Studio and check the Server Name.
+Usually it's your machine name\sqlexpress but you can see it opening the SQL Server Management Studio Express and check the Server Name.
 
 ## User is not authorized to perform this action (Local Computer Account)
 
