@@ -133,6 +133,10 @@ rhevm_history (in case exists)
 
 
 # Reports
+## How can I get the SQL Server Name?
+
+Usually it's your machine name\sqlexpress but you can check it opening the SQL Management Studio and check the Server Name.
+
 ## User is not authorized to perform this action (Local Computer Account)
 
 The migration from Windows 2003 to Windows 2008 worked just fine but I cannot login anymore to RHEV Admin Portal, received the message "User is not authorized to perform this action". What happened? 
