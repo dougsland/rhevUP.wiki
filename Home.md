@@ -131,6 +131,22 @@ rhevm_history (in case exists)
 
 7) Start all RHEVM Windows Services<br>
 
+# Screenshots
+<b><u>Help menu</b></u><br>
+![help menu](http://cloud.github.com/downloads/dougsland/rhevUP/help.png)
+
+<b><u>Backup mode</b></u><br>
+![Backup mode - screenshot 1](http://cloud.github.com/downloads/dougsland/rhevUP/backup1.png)<br>
+![Backup mode - screenshot 2](http://cloud.github.com/downloads/dougsland/rhevUP/backup2.png)<br>
+
+<b><u>Restore mode</b></u><br>
+![Restore mode - screenshot](http://cloud.github.com/downloads/dougsland/rhevUP/restore.png)
+
+<u><b>Schedule Backup</b></u><br>
+![Schedule Backup](http://cloud.github.com/downloads/dougsland/rhevUP/schedule-job.png)
+
+<u><b>RHEV Environment after backup/restore</b></u><br>
+![RHEV environment](http://cloud.github.com/downloads/dougsland/rhevUP/rhev.png)
 
 # Reports
 ## How can I get the SQL Server Name?
@@ -190,23 +206,6 @@ id	name	description	is_readonly<br>
  
 ```use rhevm;```<br>
 ```update dbo.permissions set role_id='00000000-0000-0000-0000-000000000001' where ad_element_id='user_id entry from users table';```
-
-# Screenshots
-<b><u>Help menu</b></u><br>
-![help menu](http://cloud.github.com/downloads/dougsland/rhevUP/help.png)
-
-<b><u>Backup mode</b></u><br>
-![Backup mode - screenshot 1](http://cloud.github.com/downloads/dougsland/rhevUP/backup1.png)<br>
-![Backup mode - screenshot 2](http://cloud.github.com/downloads/dougsland/rhevUP/backup2.png)<br>
-
-<b><u>Restore mode</b></u><br>
-![Restore mode - screenshot](http://cloud.github.com/downloads/dougsland/rhevUP/restore.png)
-
-<u><b>Schedule Backup</b></u><br>
-![Schedule Backup](http://cloud.github.com/downloads/dougsland/rhevUP/schedule-job.png)
-
-<u><b>RHEV Environment after backup/restore</b></u><br>
-![RHEV environment](http://cloud.github.com/downloads/dougsland/rhevUP/rhev.png)
 
 # Contact
 Please share your experience: dougsland at redhat dot com
