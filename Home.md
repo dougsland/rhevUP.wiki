@@ -8,7 +8,7 @@ rhevUP is a console tool written in C# for Microsoft Windows 2003/2008 which con
 * Restore RHEV environment on Windows<br>
 * Migrate RHEV environment from Windows 2003 to Windows 2008
 
-<b>Please note 1</b>: The backup doesn't include storage or RHEV-H side.
+<b>Please note 1</b>: The backup doesn't include storage or RHEV-H side.<br>
 <b>Please note 2</b>: Red Hat <b>DOES NOT</b> support it. It's open source project.
 
 License: GPLv2<br>
