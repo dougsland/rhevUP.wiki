@@ -134,20 +134,20 @@ rhevm_history (in case exists)
 
 # Screenshots
 <b><u>Help menu</b></u><br>
-![help menu](http://cloud.github.com/downloads/dougsland/rhevUP/help.png)
+![help menu](https://lobo.ruivo.org/~landgraf/imgs/help.png)
 
 <b><u>Backup mode</b></u><br>
-![Backup mode - screenshot 1](http://cloud.github.com/downloads/dougsland/rhevUP/backup1.png)<br>
-![Backup mode - screenshot 2](http://cloud.github.com/downloads/dougsland/rhevUP/backup2.png)<br>
+![Backup mode - screenshot 1](https://lobo.ruivo.org/~landgraf/imgs/backup1.png)<br>
+![Backup mode - screenshot 2](https://lobo.ruivo.org/~landgraf/imgs/backup2.png)<br>
 
 <b><u>Restore mode</b></u><br>
-![Restore mode - screenshot](http://cloud.github.com/downloads/dougsland/rhevUP/restore.png)
+![Restore mode - screenshot](https://lobo.ruivo.org/~landgraf/imgs/restore.png)
 
 <u><b>Schedule Backup</b></u><br>
-![Schedule Backup](http://cloud.github.com/downloads/dougsland/rhevUP/schedule-job.png)
+![Schedule Backup](https://lobo.ruivo.org/~landgraf/imgs/schedule-job.png)
 
 <u><b>RHEV Environment after backup/restore</b></u><br>
-![RHEV environment](http://cloud.github.com/downloads/dougsland/rhevUP/rhev.png)
+![RHEV environment](https://lobo.ruivo.org/~landgraf/imgs/rhev.png)
 
 # Reports
 ## How can I get the SQL Server Name?
