@@ -155,11 +155,11 @@ rhevm_history (in case exists)
 Usually it's your machine name\sqlexpress but you can see it opening the SQL Server Management Studio Express and check the Server Name.
 
 ![SQL ServerName](https://lobo.ruivo.org/~landgraf/imgs/rhevup-servername.png)
-## User is not authorized to perform this action (Local Computer Account)
+## User is not authorized to perform this action (Local Computer Account or different Active Directory)
 
 The migration from Windows 2003 to Windows 2008 worked just fine but I cannot login anymore to RHEV Admin Portal, received the message "User is not authorized to perform this action". What happened? 
 
-This issue happens because when you use Local Computer accounts, their id objects are uniques for that machine (Windows2003 or Windows2008) and moving these users to a new machine they will adquire a new id object (this is <b>not true/needed</b> when use Active Directory). 
+This issue happens because when you use Local Computer accounts or a different Active Directory, their id objects are uniques for that machine (Windows2003 or Windows2008) and moving these users to a new machine or Active Directory they will adquire a new id object (this is <b>not true/needed</b> when *SAME* use Active Directory). 
 
 To fix:
 
