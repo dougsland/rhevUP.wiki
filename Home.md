@@ -12,7 +12,7 @@ rhevUP is a console tool written in C# for Microsoft Windows 2003/2008 which con
 <b>Please note 2</b>: Red Hat <b>DOES NOT</b> support it. It's open source project.
 
 License: GPLv2<br>
-Libraries: rhevUP uses the GNU Getopt library (LGPL) for .NET
+Libraries: rhevUP uses the GNU Getopt library (LGPL) for .NET (http://getopt.codeplex.com/)
 
 Supported Environment:<br>
 
