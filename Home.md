@@ -71,6 +71,7 @@ To schedule a task on Windows, please verify:
 If you would like to help the project, below some tips:
 
 * Install Visual Studio 2008
+* Follow these steps to setup git: http://help.github.com/win-set-up-git/
 * Download ILMerge.exe  (to merge rhevUP with GNU GetOpt library)<br>
 [[http://www.microsoft.com/downloads/en/details.aspx?FamilyID=22914587-b4ad-4eae-87cf-b14ae6a939b0]]
 
