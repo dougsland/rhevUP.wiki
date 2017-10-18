@@ -25,7 +25,7 @@ Supported Environment:<br>
 [[https://github.com/dougsland/rhevUP/downloads]]
 
 # How can I use it?
-```
+> 
 rhevUP offers the following options:
 -n SQL serverName (Ex.: [Machine Name]\sqlexpress)
 -s Source directory which contains the backup for restore
@@ -34,7 +34,7 @@ rhevUP offers the following options:
 -q Quit after backup
 -i IIS wwwroot path (Ex.: c:\inetpub\wwwroot)
 -p path RHEVM files (Ex.:c:\Program Files\RedHat\RHEVManager)
-
+>
 
 Ex.: (<b>backup)</b>:<br>
  C:\>rhevUP -b -n "[Machine Name]\sqlexpress" -d C:\myBackupDir -i C:\inetpub\wwwroot 
