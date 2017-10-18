@@ -41,7 +41,7 @@ Ex.: (<b>backup)</b>:<br>
     -p c:\Program Files\RedHat\RHEVManager```
 
 Ex.: (<b>scripting (backup mode)</b>):<br>
-```C:\>rhevUP -q -b -n "[Machine Name]\sqlexpress" -d C:\myBackupDir -i C:\inetpub\wwwroot -p c:\Program Files\RedHat\RHEVManager```
+```C:\>rhevUP -q -b -n "[Machine Name]\sqlexpress" -d C:\myBackupDir -i C:\inetpub\wwwroot -p c:\Program Files\RedHat\RHEVManager
 
 Ex.: (<b>restore</b>):<br>
 ```C:\>rhevUP -r -n "[Machine Name]\sqlexpress" -s C:\myBackupDir -i C:\inetpub\wwwroot -p c:\Program Files (x86)\RedHat\RHEVManager```
